@@ -1,0 +1,7 @@
+usuario_id,nombre,area,rol,sistema,acceso_creacion_modificacion,acceso_aprobacion_pagos,ultimo_acceso,estado
+U001,Carlos Mendoza,Finanzas,Analista de Pagos,Core_Financiero,NO,SI,2026-12-28,ACTIVO
+U002,Lucia Paredes,Finanzas,Jefe de Cuentas por Pagar,Core_Financiero,SI,SI,2026-12-29,ACTIVO
+U003,Diego Herrera,TI / Soporte,Administrador de Sistema,ERP_Pagos,SI,NO,2026-12-27,ACTIVO
+U004,Sofia Viteri,Operaciones,Asistente Operativo,Core_Financiero,NO,NO,2026-08-15,INACTIVO_90D
+U005,Andres Cordero,Finanzas,Analista de Proveedores,ERP_Pagos,SI,SI,2026-12-30,ACTIVO
+U006,Valeria Ortiz,Auditoria Interna,Auditor Junior,Core_Financiero,SI,NO,2026-12-20,ACTIVO
